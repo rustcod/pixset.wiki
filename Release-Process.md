@@ -1,11 +1,9 @@
 ### `pixset_derive`
 1. Move `CHANGELOG` unreleased to new version heading
 1. Commit:
-
 ```
 $ git commit -m "chore(release): release X.X.X"
 ```
-
 1. `cargo release`
 
 ### `pixset`
